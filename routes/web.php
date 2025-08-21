@@ -4,7 +4,6 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\TodoController;
 use App\Http\Controllers\User\ForgotPasswordController;
 use App\Http\Controllers\User\UserController;
-use App\Models\User;
 
 Route::middleware(['auth'])->group(function(){
 Route::get('/todo', [TodoController::class, 'index'])->name('todo');
